@@ -3,6 +3,7 @@ When I installed the app on Windows I noticed it was listening on a virtual netw
 Turns out, Touch portal connects to the first network it encounters, this means the network with the lowest Interface metric. Now without getting to technical, here's how to fix it.
 
 1. Open Touch Portal, and check the IP it is listening on. 
+![](https://raw.githubusercontent.com/OxymoRonald/Touch-Portal/5dcbd6e5c0543cf25be1ae42424a18e3dc089972/001.PNG)
 
 2. Then completely exit Touch Portal (through the little icon in the traybar).
 
